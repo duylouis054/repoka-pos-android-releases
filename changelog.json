@@ -1,5 +1,22 @@
 [
  {
+  "at": "2026-11-30T15:07:24+07:00",
+  "sha": "19b17c88d08b35120c94cd264a118de5658e4ac9",
+  "items": [
+   "Màn Thanh toán gọn hơn, chữ trên nút hình thức thanh toán nằm giữa ô"
+  ]
+ },
+ {
+  "at": "2026-11-30T14:54:09+07:00",
+  "sha": "0623aba2e909d50a2d7c903afee72861ca9bc766",
+  "items": [
+   "Khách hàng có mã riêng (KH00001…), khách chỉ cho tên vẫn lưu được",
+   "Màn Thanh toán: tìm khách theo mã, SĐT hoặc tên và chọn khách cho bill",
+   "Thêm khách và sửa số điện thoại ở mục Khách hàng",
+   "Sửa tên Brand"
+  ]
+ },
+ {
   "at": "2026-11-25T06:33:57Z",
   "sha": "3f7befa1512828bb65d1103805b172106f1998b5",
   "items": [
