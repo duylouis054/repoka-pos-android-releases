@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-04T16:27:30+07:00",
+  "sha": "505bf24d41ae29e48a76ba229a44c876137a7410",
+  "items": [
+   "Sửa lỗi in tem Bluetooth bị dừng giữa chừng khi in nhiều loại tem, và lệnh in sau bị lệch"
+  ]
+ },
+ {
   "at": "2026-12-04T16:12:07+07:00",
   "sha": "34546d805f3278ff63eafb0631ebc529f019839f",
   "items": [
