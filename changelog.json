@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-07T12:28:20+07:00",
+  "sha": "462f1bb07198db2118658f82d79f43cb961ac9ce",
+  "items": [
+   "Thẻ kho: chạm vào mã phiếu nhập để xem phiếu nhập đó"
+  ]
+ },
+ {
+  "at": "2026-12-07T12:24:59+07:00",
+  "sha": "f8814b06a86e1702925274f55a7403f786c63e72",
+  "items": [
+   "Thẻ kho: chạm vào mã bill để xem chi tiết bill đó"
+  ]
+ },
+ {
+  "at": "2026-12-07T12:20:26+07:00",
+  "sha": "fe348df5b78467690c353d2598e4ce55cec43751",
+  "items": [
+   "Thẻ kho: xem lịch sử nhập, bán, kiểm kho của từng sản phẩm trong màn chi tiết sản phẩm",
+   "Phân quyền Giá vốn (Xem / Chỉnh sửa) theo từng tài khoản",
+   "Nhập kho tính giá vốn bình quân; giá nhập lệch chờ người có quyền duyệt ở tab Duyệt giá"
+  ]
+ },
+ {
   "at": "2026-12-04T16:34:58+07:00",
   "sha": "e47ff99cfbfb2b1db1773d578a30631aa582b4cc",
   "items": [
