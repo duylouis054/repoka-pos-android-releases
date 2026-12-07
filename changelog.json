@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-07T17:30:08+07:00",
+  "sha": "e4f98d413999a488c309a65dda86e7df0b759435",
+  "items": [
+   "Sửa được tên và VAT của danh mục sản phẩm (theo quyền)"
+  ]
+ },
+ {
+  "at": "2026-12-07T17:27:04+07:00",
+  "sha": "99d0a6e123034a19df773f8c4d6851f10f03128a",
+  "items": [
+   "Sửa được tên và VAT của danh mục sản phẩm"
+  ]
+ },
+ {
   "at": "2026-12-07T12:28:20+07:00",
   "sha": "462f1bb07198db2118658f82d79f43cb961ac9ce",
   "items": [
