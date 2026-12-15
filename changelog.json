@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-15T13:23:51+07:00",
+  "sha": "4a9a9f5c52bcef4b7304757a01a0110987b91ca0",
+  "items": [
+   "In bill: đường kẻ bảng hàng hóa in đầy đủ, không bị mất"
+  ]
+ },
+ {
+  "at": "2026-12-15T13:22:24+07:00",
+  "sha": "72055753fd9e5e38f3434a56e2b691fb5bad892f",
+  "items": [
+   "In bill: bớt phần giấy trắng thừa ở cuối bill"
+  ]
+ },
+ {
   "at": "2026-12-15T13:15:40+07:00",
   "sha": "67de07caa1d27294fe46dda62791b1c3270339a0",
   "items": [
