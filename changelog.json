@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-15T12:41:31+07:00",
+  "sha": "23e025e84f1efebbd794b541708c960849bfa679",
+  "items": [
+   "Máy in bill đổi địa chỉ (sau khi tắt/bật modem): app tự tìm lại và in tiếp"
+  ]
+ },
+ {
+  "at": "2026-12-15T12:37:12+07:00",
+  "sha": "4b12afe34cbfbc959cab0411c9855651683a82a9",
+  "items": [
+   "Máy in bill: app tự tìm máy in trong cùng Wi-Fi, chạm để chọn"
+  ]
+ },
+ {
+  "at": "2026-12-15T12:35:15+07:00",
+  "sha": "a4b48d81551edad45d50994a4cf0c3848b08cba8",
+  "items": [
+   "In bill qua máy in bill nối mạng Wi-Fi của cửa hàng: cài ở Thêm → Máy in bill",
+   "Màn Thanh toán có thêm nút \"Lưu & In\" để lưu đơn và in bill luôn",
+   "Chi tiết đơn có nút \"In bill\" để in lại bill"
+  ]
+ },
+ {
   "at": "2026-12-09T12:58:05+07:00",
   "sha": "9fac03fde437583fbccf9c98afcd861de0f150b3",
   "items": [
