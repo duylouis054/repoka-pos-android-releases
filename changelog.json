@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-15T13:15:40+07:00",
+  "sha": "67de07caa1d27294fe46dda62791b1c3270339a0",
+  "items": [
+   "Máy in bill: thêm chọn Cỡ chữ bill; mặc định gọn hơn để dòng tổng tiền và dòng cuối bill không bị xuống hàng"
+  ]
+ },
+ {
   "at": "2026-12-15T12:41:31+07:00",
   "sha": "23e025e84f1efebbd794b541708c960849bfa679",
   "items": [
