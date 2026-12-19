@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-19T19:51:24+07:00",
+  "sha": "f1f9214e9d8dcde9fd7d8737b648577ed0199e6d",
+  "items": [
+   "In tem: thêm ô \"Dừng để xé\" để tem dừng đúng đường cắt; mặc định theo cài đặt máy in của cửa hàng"
+  ]
+ },
+ {
+  "at": "2026-12-19T19:49:25+07:00",
+  "sha": "9d240142946e3fd3e1a10c465f9c261f2f90efc3",
+  "items": [
+   "In tem: khổ tem mặc định trở lại 72 × 22 mm (đúng cuộn tem)"
+  ]
+ },
+ {
   "at": "2026-12-19T18:48:48+07:00",
   "sha": "06e4d3d2f62f186df4f098db82acfe10c002cb8b",
   "items": [
